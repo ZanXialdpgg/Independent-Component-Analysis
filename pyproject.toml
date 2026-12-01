@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ica-kurtosis-demo"
+version = "0.1.0"
+description = "Kurtosis-based ICA implementation following Section 9.3.4"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+include = ["ica*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
